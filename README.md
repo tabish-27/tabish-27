@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:0891B2&height=200&section=header&text=Tabish%20Javed&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20scalable%20web%20%26%20mobile%20apps&descAlignY=60&descSize=16&animation=fadeIn" alt="Tabish Javed — Full-Stack Developer" width="100%" />
+<img src="https://vercel.app" alt="Tabish Javed - Full-Stack Developer" width="100%" />
 
 <a href="https://komarev.com/ghpvc/?username=tabish-27"><img src="https://komarev.com/ghpvc/?username=tabish-27&style=flat-square&color=0891b2&label=PROFILE+VISITS" alt="Profile visits" /></a>
 
