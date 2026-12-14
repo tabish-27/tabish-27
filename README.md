@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:0891B2&height=200&section=header&text=Tabish%20Javed&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Web%20Developer%20%7C%20Building%20real-world%20digital%20experiences&descAlignY=60&descSize=16&animation=fadeIn" alt="Tabish Javed — Web Developer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,45:312E81,100:0891B2&height=200&section=header&text=Tabish%20Javed&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Building%20scalable%20web%20%26%20mobile%20apps&descAlignY=60&descSize=16&animation=fadeIn" alt="Tabish Javed — Full-Stack Developer" width="100%" />
 
 <a href="https://komarev.com/ghpvc/?username=tabish-27"><img src="https://komarev.com/ghpvc/?username=tabish-27&style=flat-square&color=0891b2&label=PROFILE+VISITS" alt="Profile visits" /></a>
 
-**Web Developer · Full-Stack Development · Production Websites**
+**Full-Stack Developer · Web & Mobile Apps (Android/iOS) · Production Systems**
 
-I build responsive websites and web applications for real businesses—from brand websites and campaign pages to booking, learning, and verification experiences. In my professional work, I’ve independently delivered projects across multiple live domains.
+I build and ship production-ready web and mobile applications end-to-end. As the sole developer managing an entire company's technical ecosystem, I've independently architected and delivered platforms across multiple live domains.
 
 [Portfolio](https://new-portfolio-lime-iota.vercel.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/tabish-javed/) &nbsp;·&nbsp; [Email](mailto:tabishjaved2030@gmail.com) &nbsp;·&nbsp; [LeetCode](https://leetcode.com/u/Tabish_javed/)
 
@@ -20,6 +20,10 @@ These are live websites and products I worked on professionally. The code is mai
 
 | Live project | Overview |
 | --- | --- |
+| [BeautyWellnessJobs](https://beautywellnessjobs.com) | Cross-platform job portal (Web, Android & iOS) built with Next.js & Kotlin, serving 5,000+ active users. |
+| Maverick App (Internal System) | Real-time daily task tracking and reporting platform for MarTech, MarCom & Production teams. |
+| Enterprise ERP System (Internal System) | Large-scale MERN stack ERP platform streamlining operations across multiple departments. |
+| [IzaBeauty](https://izabeauty.in) | Full-fledged e-commerce platform with web and mobile app interfaces. |
 | [UK International](https://uk-international.com) | Main company website. |
 | [UK Beauty School](https://ukbeautyschool.in) | Student portfolio website. |
 | [MyHireShield](https://myhireshield.com) | Employee verification platform. |
@@ -44,14 +48,12 @@ These are live websites and products I worked on professionally. The code is mai
 
 ## Skills & tools
 
-**Frontend:** HTML, CSS, JavaScript, React, TypeScript, Redux, Tailwind CSS, Bootstrap, Material UI  
-**Backend & data:** Node.js, Express.js, MongoDB, PHP  
-**Tools:** Git, GitHub, VS Code, Vercel  
-**Foundations:** C/C++, object-oriented programming, data structures and algorithms, DBMS, operating systems, computer networks
+**Frontend & Mobile:** Next.js, React, Kotlin (Android/iOS), JavaScript, TypeScript, Redux, Tailwind CSS, Three.js, GSAP, HTML5, CSS3  
+**Backend & Databases:** Node.js, Express.js, PHP, MongoDB, MySQL, Redis, REST APIs, JWT Authentication  
+**DevOps & Cloud:** AWS, Docker, CI/CD Pipelines, Git, GitHub, Vercel  
+**Core Foundations:** C/C++, Data Structures & Algorithms (300+ LeetCode solved), System Design, OOP, DBMS, OS, Computer Networks
 
 ## Coding activity
-
-The GitHub profile-stats card was removed because its image service is currently returning a broken image. Your contribution history is still available directly on [your GitHub profile](https://github.com/tabish-27?tab=overview), and your coding profiles are linked below.
 
 <div align="center">
 
@@ -64,7 +66,7 @@ The GitHub profile-stats card was removed because its image service is currently
 
 ## Get in touch
 
-I’m open to professional connections, collaboration, and interesting web projects.
+Open to Full-Stack Developer opportunities at product-based companies. Feel free to connect if you're building something interesting!
 
 <div align="center">
 
